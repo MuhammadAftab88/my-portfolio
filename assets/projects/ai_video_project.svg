@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="background" x1="76" y1="40" x2="1097" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111525"/>
+      <stop offset=".52" stop-color="#10121f"/>
+      <stop offset="1" stop-color="#080b13"/>
+    </linearGradient>
+    <linearGradient id="title" x1="82" y1="292" x2="573" y2="472" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#a8b7ff"/>
+    </linearGradient>
+    <linearGradient id="mind" x1="758" y1="207" x2="1024" y2="545" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8eaff"/>
+      <stop offset=".45" stop-color="#a99aff"/>
+      <stop offset="1" stop-color="#5a55c9"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="702" y1="151" x2="1094" y2="592" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8ef8ee"/>
+      <stop offset=".52" stop-color="#9a83ff"/>
+      <stop offset="1" stop-color="#55b5ff"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="0" cy="0" r="1" gradientTransform="matrix(380 0 0 355 899 372)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6653e8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#6653e8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="581" y="70" width="637" height="621" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="smallGlow" x="702" y="145" width="407" height="456" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <path fill="url(#background)" d="M0 0h1200v750H0z"/>
+  <path fill="url(#ambient)" d="M0 0h1200v750H0z"/>
+  <path d="M0 0h1200v750H0z" fill="#fff" fill-opacity=".012"/>
+
+  <g stroke="#c8d0ff" stroke-opacity=".055">
+    <path d="M0 145h1200M0 610h1200M620 0v750M1140 0v750"/>
+    <path d="M70 0v750M0 70h1200"/>
+  </g>
+  <path d="M0 0h7v750H0z" fill="#7c6cff"/>
+  <path d="M71 112h1058" stroke="#e8eaff" stroke-opacity=".16"/>
+
+  <g font-family="Arial,sans-serif">
+    <path d="M75 72h28l9 9-9 9H75l-9-9 9-9Z" fill="#8ef8ee"/>
+    <path d="m81 81 4-5 4 5-4 5-4-5Z" fill="#111525"/>
+    <text x="125" y="86" fill="#f3f5ff" font-size="12" font-weight="700" letter-spacing="3.2">AFTAB</text>
+    <text x="179" y="86" fill="#9ea8c4" font-size="12" letter-spacing="2.6">AI STUDIO</text>
+    <text x="1123" y="85" fill="#a8b2ca" font-size="10" letter-spacing="2" text-anchor="end">ORIGINAL SHORT FILM</text>
+    <circle cx="1096" cy="81" r="3" fill="#8ef8ee"/>
+  </g>
+
+  <circle cx="903" cy="374" r="222" fill="#8c70ff" fill-opacity=".24" filter="url(#softGlow)"/>
+  <circle cx="903" cy="374" r="198" stroke="url(#ring)" stroke-opacity=".35" stroke-width="1.5"/>
+  <circle cx="903" cy="374" r="179" stroke="#dce1ff" stroke-opacity=".12" stroke-dasharray="2 9"/>
+  <circle cx="903" cy="374" r="155" stroke="url(#ring)" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="903" cy="374" r="145" fill="#8e7dff" fill-opacity=".46" filter="url(#smallGlow)"/>
+  <circle cx="903" cy="374" r="136" fill="#14182b" stroke="#d9dcff" stroke-opacity=".26"/>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M819 300c14-35 45-59 83-62 55-4 99 39 100 94 0 27-9 46-26 64-12 13-19 27-19 44H848c0-20-8-35-23-50-19-19-27-43-24-69 1-7 3-14 6-21Z" fill="#9b87ff" fill-opacity=".12" stroke="url(#ring)" stroke-width="2"/>
+    <path d="M878 286c-18-14-42-10-52 10-8 16-5 39 9 52 10 10 20 12 32 9m15-71c20-14 41-4 46 15 5 15 2 37-10 48-8 7-16 10-25 8" stroke="url(#mind)" stroke-width="3"/>
+    <path d="M858 368c16 10 34 10 51 1m-62 37h72m-65 13h58m-51 13h45" stroke="#c5c6ff" stroke-opacity=".85" stroke-width="2.5"/>
+    <path d="m896 316 15 7m-68-7-13 7m34 47 14-7" stroke="#8ef8ee" stroke-width="2.5"/>
+    <path d="M861 286h-28m117 31h27m-30 65h38m-114 37h-35m97 33h30" stroke="#8ef8ee" stroke-opacity=".58" stroke-width="1.5"/>
+  </g>
+
+  <g stroke="#8ef8ee" stroke-opacity=".42" stroke-width="1">
+    <path d="m737 272 40 14m-54 74 53-4m-34 96 63-32m233-143-44 19m71 71-55-5m44 100-63-31"/>
+    <path d="m777 286 8-2-2 8m-9 62 8-5 1 8m-32 89 2-9 8 4m233-145-8-1 3 8m70 62-8-5-1 8m43 82-2-9-8 4"/>
+  </g>
+  <g fill="#c7fff8">
+    <circle cx="737" cy="272" r="3"/><circle cx="723" cy="360" r="3"/><circle cx="742" cy="456" r="3"/>
+    <circle cx="1032" cy="276" r="3"/><circle cx="1087" cy="350" r="3"/><circle cx="1067" cy="450" r="3"/>
+    <circle cx="807" cy="205" r="2"/><circle cx="1003" cy="205" r="2"/>
+  </g>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="76" y="168" width="145" height="27" rx="13.5" fill="#8ef8ee" fill-opacity=".1" stroke="#8ef8ee" stroke-opacity=".45"/>
+    <circle cx="94" cy="181.5" r="3.5" fill="#8ef8ee"/>
+    <text x="108" y="185" fill="#bcfff8" font-size="10" font-weight="700" letter-spacing="2">NEW TRAILER</text>
+
+    <text x="76" y="249" fill="#a9a0ff" font-size="12" font-weight="700" letter-spacing="4">A SHORT FILM ABOUT TOMORROW</text>
+    <text x="70" y="341" fill="url(#title)" font-size="83" font-weight="700" letter-spacing="-3">NEURAL</text>
+    <text x="75" y="423" fill="#f5f6ff" font-size="66" font-weight="300" letter-spacing="8">STREAM</text>
+    <path d="M79 452h389" stroke="url(#ring)" stroke-width="2"/>
+    <text x="79" y="484" fill="#aeb6cf" font-size="15" letter-spacing=".35">Where human thought meets machine intelligence.</text>
+
+    <rect x="77" y="530" width="101" height="31" rx="15.5" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".14"/>
+    <text x="127.5" y="550" fill="#dfe4f8" font-size="10" font-weight="700" letter-spacing="1.4" text-anchor="middle">SCI-FI</text>
+    <rect x="188" y="530" width="126" height="31" rx="15.5" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".14"/>
+    <text x="251" y="550" fill="#dfe4f8" font-size="10" font-weight="700" letter-spacing="1.4" text-anchor="middle">AI ORIGINAL</text>
+    <text x="78" y="649" fill="#9ba5bd" font-size="10" letter-spacing="2">A NEW VISION OF WHAT COMES NEXT</text>
+    <text x="1120" y="649" fill="#9ba5bd" font-size="10" letter-spacing="2" text-anchor="end">TRAILER  /  04:32</text>
+  </g>
+
+  <circle cx="1029" cy="533" r="35" fill="#121727" stroke="#d9dcff" stroke-opacity=".35"/>
+  <circle cx="1029" cy="533" r="28" stroke="#8ef8ee" stroke-opacity=".65"/>
+  <path d="m1024 520 18 13-18 13v-26Z" fill="#e8ffff"/>
+  <path d="M77 681h1046" stroke="#e8eaff" stroke-opacity=".16"/>
+  <path d="M77 681h307" stroke="#8ef8ee" stroke-width="2"/>
+</svg>

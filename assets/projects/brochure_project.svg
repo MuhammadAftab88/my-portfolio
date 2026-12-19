@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="studio" x1="52" y1="34" x2="1144" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f0eee8"/>
+      <stop offset="1" stop-color="#d2dbe0"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="164" y1="165" x2="445" y2="524" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#244b64"/>
+      <stop offset="1" stop-color="#102938"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="753" y1="115" x2="1064" y2="537" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f18d72"/>
+      <stop offset="1" stop-color="#d85e4d"/>
+    </linearGradient>
+    <linearGradient id="architecture" x1="178" y1="315" x2="444" y2="494" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69c8c0"/>
+      <stop offset=".52" stop-color="#e5b977"/>
+      <stop offset="1" stop-color="#ec795e"/>
+    </linearGradient>
+    <filter id="shadow" x="76" y="46" width="1048" height="690" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="25" flood-color="#273b48" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <path fill="url(#studio)" d="M0 0h1200v750H0z"/>
+  <circle cx="1018" cy="95" r="205" fill="#f2bc94" fill-opacity=".26"/>
+  <circle cx="129" cy="675" r="230" fill="#7fcac1" fill-opacity=".16"/>
+  <path d="M0 596c237-45 447-31 663 10 189 36 360 28 537-18v162H0V596Z" fill="#c6d0d2" fill-opacity=".46"/>
+  <path d="M0 617c290-43 532-12 775 22 161 22 303 15 425-11" stroke="#fff" stroke-opacity=".42" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="142" y="111" width="916" height="430" rx="8" fill="#fffdf7"/>
+    <path d="M153 122h287v408H153z" fill="url(#navy)"/>
+    <path d="M440 122h311v408H440z" fill="#fffdf7"/>
+    <path d="M751 122h296v408H751z" fill="url(#coral)"/>
+    <path d="M439 122v408m312-408v408" stroke="#71808a" stroke-opacity=".32" stroke-width="2"/>
+    <path d="M444 122v408m312-408v408" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+    <text x="179" y="165" fill="#d9e7e8" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">KINETIQ  /  COMPANY PROFILE</text>
+    <text x="178" y="221" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing=".5">DESIGN FOR</text>
+    <text x="178" y="256" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing=".5">WHAT'S NEXT.</text>
+    <path d="M180 278h91" stroke="#a3e635" stroke-width="4" stroke-linecap="round"/>
+    <rect x="177" y="305" width="238" height="183" rx="5" fill="url(#architecture)"/>
+    <circle cx="364" cy="345" r="29" fill="#ffe2a6" fill-opacity=".9"/>
+    <path d="M177 432 244 363l45 44 49-73 77 103v51H177v-56Z" fill="#1e6170" fill-opacity=".86"/>
+    <path d="M177 455 236 407l43 28 63-48 73 59v42H177v-33Z" fill="#153d55" fill-opacity=".9"/>
+    <path d="M199 488V421h24v67m22 0v-48h27v48m26 0v-68h24v68m25 0v-52h25v52" fill="#a5d6cd"/>
+    <text x="179" y="514" fill="#d6e5e3" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">STRATEGY  •  IDENTITY  •  DIGITAL</text>
+    <text x="472" y="169" fill="#d8765d" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">A CREATIVE PARTNER</text>
+    <text x="470" y="225" fill="#18374a" font-family="Georgia,serif" font-size="34" font-weight="700">Built for</text>
+    <text x="470" y="266" fill="#18374a" font-family="Georgia,serif" font-size="34" font-weight="700">bold moves.</text>
+    <text x="472" y="304" fill="#667a83" font-family="Arial,sans-serif" font-size="10">We help ambitious teams turn clear thinking</text>
+    <text x="472" y="321" fill="#667a83" font-family="Arial,sans-serif" font-size="10">into distinctive brands and meaningful</text>
+    <text x="472" y="338" fill="#667a83" font-family="Arial,sans-serif" font-size="10">experiences people remember.</text>
+    <path d="M472 366h238" stroke="#d7dfdc"/>
+    <circle cx="483" cy="394" r="8" fill="#e3f2ec"/>
+    <path d="m480 394 2 2 4-5" stroke="#268773" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="500" y="398" fill="#355565" font-family="Arial,sans-serif" font-size="10" font-weight="700">Brand strategy</text>
+    <circle cx="483" cy="426" r="8" fill="#fff0e8"/>
+    <path d="m480 426 2 2 4-5" stroke="#dc735c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="500" y="430" fill="#355565" font-family="Arial,sans-serif" font-size="10" font-weight="700">Visual identity</text>
+    <circle cx="483" cy="458" r="8" fill="#e8eef8"/>
+    <path d="m480 458 2 2 4-5" stroke="#5b7fbd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="500" y="462" fill="#355565" font-family="Arial,sans-serif" font-size="10" font-weight="700">Digital experiences</text>
+    <path d="M793 167h71" stroke="#ffe0bd" stroke-opacity=".8" stroke-width="2"/>
+    <text x="792" y="198" fill="#fff5e9" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">OUR APPROACH</text>
+    <text x="790" y="257" fill="#fff" font-family="Georgia,serif" font-size="29" font-weight="700">Make every</text>
+    <text x="790" y="293" fill="#fff" font-family="Georgia,serif" font-size="29" font-weight="700">detail count.</text>
+    <path d="M793 327h204" stroke="#ffe0bd" stroke-opacity=".55"/>
+    <text x="793" y="357" fill="#fff4e9" font-family="Arial,sans-serif" font-size="10">01  Discover the opportunity</text>
+    <text x="793" y="385" fill="#fff4e9" font-family="Arial,sans-serif" font-size="10">02  Shape a clear direction</text>
+    <text x="793" y="413" fill="#fff4e9" font-family="Arial,sans-serif" font-size="10">03  Create with intention</text>
+    <rect x="791" y="445" width="164" height="39" rx="19" fill="#fff8ed"/>
+    <text x="815" y="469" fill="#a84f43" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".5">KINETIQSTUDIO.CO</text>
+    <circle cx="1003" cy="490" r="18" stroke="#fff4e9" stroke-opacity=".76" stroke-width="1.5"/>
+    <path d="M995 490h16m-7-7 7 7-7 7" stroke="#fff4e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M440 122h8v408h-8zm311 0h8v408h-8z" fill="#102938" fill-opacity=".08"/>
+  </g>
+  <g transform="rotate(-5 340 603)" filter="url(#shadow)">
+    <rect x="184" y="556" width="330" height="112" rx="7" fill="#17384b"/>
+    <path d="M211 594 225 579l11 12 13-18 20 24h-58l13-13 9 10" stroke="#f08b6e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+    <text x="296" y="604" fill="#f7f4ec" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">KINETIQ</text>
+    <text x="212" y="641" fill="#c2d2d5" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.5">CREATIVE STRATEGY STUDIO</text>
+    <circle cx="478" cy="593" r="5" fill="#a3e635"/>
+  </g>
+  <g transform="rotate(4 825 605)" filter="url(#shadow)">
+    <rect x="684" y="565" width="352" height="106" rx="7" fill="#fffdf7"/>
+    <text x="713" y="601" fill="#17384b" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">MAYA REED</text>
+    <text x="713" y="623" fill="#74858a" font-family="Arial,sans-serif" font-size="9">Creative Director</text>
+    <path d="M713 638h120" stroke="#e0e5df"/>
+    <text x="713" y="655" fill="#58707a" font-family="Arial,sans-serif" font-size="8">hello@kinetiqstudio.co</text>
+    <circle cx="1001" cy="616" r="18" fill="#f18d72"/>
+    <path d="m992 616 7-8 6 7 6-10 10 11h-29l6-6 5 6" stroke="#fffdf7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  </g>
+</svg>

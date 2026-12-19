@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="65" y1="45" x2="1131" y2="715" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d8e6df"/>
+      <stop offset="1" stop-color="#9db8a8"/>
+    </linearGradient>
+    <linearGradient id="slide" x1="244" y1="141" x2="970" y2="581" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12372d"/>
+      <stop offset="1" stop-color="#071b16"/>
+    </linearGradient>
+    <filter id="shadow" x="100" y="68" width="1000" height="632" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="22" stdDeviation="25" flood-color="#173b2f" flood-opacity=".34"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v750H0z"/>
+  <circle cx="1065" cy="96" r="190" fill="#f6e2ae" fill-opacity=".25"/>
+  <path d="M0 585c194-54 391-21 578 14 214 41 432 20 622-39v190H0V585Z" fill="#8fa693" fill-opacity=".46"/>
+  <g filter="url(#shadow)">
+    <rect x="151" y="91" width="898" height="510" rx="18" fill="#18231e"/>
+    <rect x="169" y="109" width="862" height="474" rx="8" fill="url(#slide)"/>
+    <circle cx="959" cy="154" r="102" fill="#2dd4bf" fill-opacity=".07"/>
+    <path d="M169 109h14v474h-14z" fill="#a3e635"/>
+    <text x="220" y="164" fill="#a3e635" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="3">NORTHSTAR  /  STRATEGY 2025</text>
+    <text x="218" y="250" fill="#f1fff8" font-family="Arial,sans-serif" font-size="51" font-weight="700">A clearer path</text>
+    <text x="218" y="307" fill="#f1fff8" font-family="Arial,sans-serif" font-size="51" font-weight="700">to lasting growth.</text>
+    <text x="221" y="355" fill="#a7c3b4" font-family="Arial,sans-serif" font-size="15">A focused plan for building stronger customer</text>
+    <text x="221" y="380" fill="#a7c3b4" font-family="Arial,sans-serif" font-size="15">relationships and a more resilient business.</text>
+    <rect x="222" y="418" width="145" height="41" rx="20" fill="#2dd4bf"/>
+    <text x="250" y="444" fill="#09231b" font-family="Arial,sans-serif" font-size="11" font-weight="700">2025 GROWTH PLAN</text>
+    <path d="M678 197h293v283H678z" fill="#173f33" stroke="#427466" stroke-opacity=".5"/>
+    <text x="703" y="228" fill="#d9eee2" font-family="Arial,sans-serif" font-size="12" font-weight="700">Growth outlook</text>
+    <text x="703" y="248" fill="#85a89a" font-family="Arial,sans-serif" font-size="9">Revenue index / quarterly</text>
+    <path d="M709 421h228M709 378h228M709 335h228M709 292h228" stroke="#396154" stroke-dasharray="4 6"/>
+    <path d="M724 407h26v14h-26zm49-38h26v52h-26zm49-40h26v92h-26zm49-65h26v157h-26zm49-27h26v184h-26z" fill="#2dd4bf"/>
+    <path d="m724 348 49-19 49-25 49-40 49-19" stroke="#a3e635" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="724" cy="348" r="4" fill="#d7ffb2"/><circle cx="773" cy="329" r="4" fill="#d7ffb2"/>
+    <circle cx="822" cy="304" r="4" fill="#d7ffb2"/><circle cx="871" cy="264" r="4" fill="#d7ffb2"/><circle cx="920" cy="245" r="4" fill="#d7ffb2"/>
+    <text x="222" y="548" fill="#89a99a" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">INSIGHT  /  ALIGNMENT  /  IMPACT</text>
+    <circle cx="600" cy="616" r="5" fill="#91a399"/>
+    <path d="M600 601v15m-280 17h560l43 28H277l43-28Z" fill="#52695c"/>
+    <path d="M285 644h630l39 18H246l39-18Z" fill="#708477"/>
+    <path d="M469 651h261l-14 8H483l-14-8Z" fill="#a2b3a5"/>
+  </g>
+</svg>

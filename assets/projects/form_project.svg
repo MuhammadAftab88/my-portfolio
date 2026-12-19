@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="1128" y2="710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dcebe6"/>
+      <stop offset="1" stop-color="#bfd8cf"/>
+    </linearGradient>
+    <filter id="shadow" x="86" y="58" width="1028" height="637" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#21463b" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v750H0z"/>
+  <circle cx="1070" cy="85" r="200" fill="#a3e635" fill-opacity=".14"/>
+  <circle cx="105" cy="680" r="190" fill="#2dd4bf" fill-opacity=".12"/>
+  <g filter="url(#shadow)">
+    <rect x="114" y="80" width="972" height="580" rx="18" fill="#f8fbf8"/>
+    <path d="M132 80h936a18 18 0 0 1 18 18v54H114V98a18 18 0 0 1 18-18Z" fill="#fff"/>
+    <circle cx="144" cy="111" r="5" fill="#ee8a79"/>
+    <circle cx="164" cy="111" r="5" fill="#edc05b"/>
+    <circle cx="184" cy="111" r="5" fill="#80b98b"/>
+    <text x="232" y="116" fill="#26473d" font-family="Arial,sans-serif" font-size="14" font-weight="700">FORMFLOW</text>
+    <rect x="854" y="94" width="86" height="32" rx="7" fill="#f0f5f1"/>
+    <text x="875" y="114" fill="#64786c" font-family="Arial,sans-serif" font-size="10">Preview</text>
+    <rect x="951" y="94" width="110" height="32" rx="7" fill="#217a62"/>
+    <text x="977" y="114" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700">Publish form</text>
+    <path d="M114 152h972v508H114z" fill="#f2f6f2"/>
+    <path d="M114 152h193v508H114z" fill="#fff"/>
+    <text x="139" y="189" fill="#87988d" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">BUILDING BLOCKS</text>
+    <rect x="135" y="208" width="151" height="47" rx="7" fill="#f7faf7" stroke="#e0e9e1"/>
+    <rect x="150" y="222" width="17" height="17" rx="4" fill="#dcf2ea"/>
+    <path d="M155 230h7m-3.5-3.5v7" stroke="#218165" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="177" y="231" fill="#42584c" font-family="Arial,sans-serif" font-size="11">Short answer</text>
+    <rect x="135" y="264" width="151" height="47" rx="7" fill="#f7faf7" stroke="#e0e9e1"/>
+    <rect x="150" y="278" width="17" height="17" rx="4" fill="#e9e2f6"/>
+    <path d="M154 283h9m-9 4h9m-9 4h6" stroke="#795eb5" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="177" y="287" fill="#42584c" font-family="Arial,sans-serif" font-size="11">Long answer</text>
+    <rect x="135" y="320" width="151" height="47" rx="7" fill="#f7faf7" stroke="#e0e9e1"/>
+    <rect x="150" y="334" width="17" height="17" rx="4" fill="#fff0d9"/>
+    <circle cx="158.5" cy="342.5" r="5" stroke="#c18136" stroke-width="1.5"/>
+    <text x="177" y="343" fill="#42584c" font-family="Arial,sans-serif" font-size="11">Multiple choice</text>
+    <rect x="135" y="376" width="151" height="47" rx="7" fill="#f7faf7" stroke="#e0e9e1"/>
+    <rect x="150" y="390" width="17" height="17" rx="4" fill="#e4ecfb"/>
+    <path d="M154 395h9m-9 4h9m-9 4h6" stroke="#5b83c6" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="177" y="399" fill="#42584c" font-family="Arial,sans-serif" font-size="11">Dropdown</text>
+    <text x="139" y="464" fill="#87988d" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">YOUR WORKSPACE</text>
+    <circle cx="153" cy="490" r="7" fill="#d5efe4"/>
+    <path d="M150 490h6m-3-3v6" stroke="#278468" stroke-width="1.2"/>
+    <text x="169" y="494" fill="#53685c" font-family="Arial,sans-serif" font-size="10">New question</text>
+    <circle cx="153" cy="522" r="7" fill="#d5efe4"/>
+    <path d="M150 522h6m-3-3v6" stroke="#278468" stroke-width="1.2"/>
+    <text x="169" y="526" fill="#53685c" font-family="Arial,sans-serif" font-size="10">Add a section</text>
+    <text x="338" y="191" fill="#829288" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">FORM CANVAS</text>
+    <rect x="342" y="213" width="360" height="412" rx="12" fill="#e5eee8"/>
+    <rect x="363" y="233" width="318" height="371" rx="9" fill="#fff" stroke="#e1e9e2"/>
+    <rect x="363" y="233" width="318" height="98" rx="9" fill="#1d6552"/>
+    <path d="M363 322h318v9H363z" fill="#1d6552"/>
+    <text x="386" y="267" fill="#c8f2de" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">NORTHSTAR STUDIO</text>
+    <text x="386" y="295" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">Let's work together</text>
+    <text x="386" y="317" fill="#d0e9db" font-family="Arial,sans-serif" font-size="9">Tell us a little about your next big idea.</text>
+    <text x="386" y="359" fill="#3b5146" font-family="Arial,sans-serif" font-size="10" font-weight="700">Your name</text>
+    <rect x="386" y="369" width="272" height="31" rx="5" fill="#fbfcfb" stroke="#d9e4dc"/>
+    <text x="397" y="389" fill="#a4b0a7" font-family="Arial,sans-serif" font-size="9">Enter your full name</text>
+    <text x="386" y="425" fill="#3b5146" font-family="Arial,sans-serif" font-size="10" font-weight="700">What do you need help with?</text>
+    <rect x="386" y="436" width="272" height="31" rx="5" fill="#fbfcfb" stroke="#d9e4dc"/>
+    <text x="397" y="456" fill="#6d8174" font-family="Arial,sans-serif" font-size="9">Website design</text>
+    <path d="m645 448 5 5 5-5" stroke="#839489" stroke-width="1.5"/>
+    <text x="386" y="492" fill="#3b5146" font-family="Arial,sans-serif" font-size="10" font-weight="700">Project details</text>
+    <rect x="386" y="502" width="272" height="49" rx="5" fill="#fbfcfb" stroke="#d9e4dc"/>
+    <text x="397" y="522" fill="#a4b0a7" font-family="Arial,sans-serif" font-size="9">Share your goals and timeline</text>
+    <rect x="386" y="565" width="103" height="25" rx="5" fill="#2d9a74"/>
+    <text x="408" y="582" fill="#fff" font-family="Arial,sans-serif" font-size="9" font-weight="700">Send inquiry</text>
+    <text x="744" y="191" fill="#829288" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">FIELD SETTINGS</text>
+    <rect x="742" y="213" width="318" height="151" rx="10" fill="#fff" stroke="#e1e9e2"/>
+    <text x="765" y="244" fill="#3b5146" font-family="Arial,sans-serif" font-size="11" font-weight="700">Question label</text>
+    <rect x="765" y="257" width="272" height="35" rx="5" fill="#fbfcfb" stroke="#d9e4dc"/>
+    <text x="778" y="279" fill="#596e61" font-family="Arial,sans-serif" font-size="10">Your name</text>
+    <text x="765" y="322" fill="#3b5146" font-family="Arial,sans-serif" font-size="10" font-weight="700">Required field</text>
+    <rect x="1001" y="307" width="35" height="20" rx="10" fill="#278468"/>
+    <circle cx="1025" cy="317" r="7" fill="#fff"/>
+    <text x="744" y="405" fill="#829288" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">FORM INSIGHTS</text>
+    <rect x="742" y="427" width="318" height="198" rx="10" fill="#fff" stroke="#e1e9e2"/>
+    <text x="765" y="460" fill="#3b5146" font-family="Arial,sans-serif" font-size="11" font-weight="700">Last 7 days</text>
+    <text x="765" y="510" fill="#1d6552" font-family="Arial,sans-serif" font-size="29" font-weight="700">1,284</text>
+    <text x="765" y="530" fill="#87988d" font-family="Arial,sans-serif" font-size="9">form visits</text>
+    <text x="907" y="510" fill="#1d6552" font-family="Arial,sans-serif" font-size="29" font-weight="700">68%</text>
+    <text x="907" y="530" fill="#87988d" font-family="Arial,sans-serif" font-size="9">completion rate</text>
+    <path d="m766 591 29-16 29 8 29-29 29 11 29-25 29 12 29-36 29 8 29-22" stroke="#2d9a74" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  </g>
+</svg>
